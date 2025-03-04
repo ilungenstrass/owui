@@ -195,7 +195,7 @@
 </script>
 
 <svelte:head>
-	<title>#{channel?.name ?? 'Channel'} | Faro AI</title>
+	<title>#{channel?.name ?? 'Channel'} | Asistente FaroCG</title>
 </svelte:head>
 
 <div

@@ -43,6 +43,7 @@
 	import ChangelogModal from '$lib/components/ChangelogModal.svelte';
 	import AccountPending from '$lib/components/layout/Overlay/AccountPending.svelte';
 	import UpdateInfoToast from '$lib/components/layout/UpdateInfoToast.svelte';
+	import Navbar from '$lib/components/channel/Navbar.svelte';
 
 	const i18n = getContext('i18n');
 
@@ -344,5 +345,17 @@
 	pre[class*='language-'] button:hover {
 		cursor: pointer;
 		background-color: #bcbabb;
+	}
+
+	.navbar {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		z-index: 50; /* Por encima del contenido */
+		background: rgba(255, 255, 255, 0.9);
+		backdrop-filter: blur(10px);
+		padding: 1rem;
+		box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 	}
 </style>

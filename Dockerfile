@@ -47,7 +47,7 @@ ARG USE_RERANKING_MODEL
 ARG UID
 ARG GID
 
-ENV WEBUI_NAME="Placeholder Nombre"
+ENV WEBUI_NAME="Asistente FaroCG"
 
 ## Basis ##
 ENV ENV=prod \
