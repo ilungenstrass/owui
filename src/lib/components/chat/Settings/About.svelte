@@ -113,7 +113,7 @@
 		</div>
 
 		<div class="flex space-x-1">
-			<a href="https://discord.gg/5rJgQTnV4s" target="_blank">
+			<!-- <a href="https://discord.gg/5rJgQTnV4s" target="_blank">
 				<img
 					alt="Discord"
 					src="https://img.shields.io/badge/Discord-Open_WebUI-blue?logo=discord&logoColor=white"
@@ -132,7 +132,7 @@
 					alt="Github Repo"
 					src="https://img.shields.io/github/stars/open-webui/open-webui?style=social&label=Star us on Github"
 				/>
-			</a>
+			</a> -->
 		</div>
 
 		<div>
