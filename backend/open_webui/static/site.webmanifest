@@ -1,6 +1,6 @@
 {
   "name": "Asistente FaroCG",
-  "short_name": "FaroAI",
+  "short_name": "FaroCG",
   "icons": [
     {
       "src": "/static/web-app-manifest-192x192.png",
