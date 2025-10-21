@@ -310,3 +310,5 @@ dist
 cypress/videos
 cypress/screenshots
 .vscode/settings.json
+asistente-farocg.tar.gz
+asistente-farocg.tar.xz
