@@ -424,7 +424,7 @@
 			keywords: [
 				'about app',
 				'about me',
-				'about open webui',
+				'about Faro AI',
 				'about page',
 				'about us',
 				'aboutapp',

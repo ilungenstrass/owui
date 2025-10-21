@@ -39,6 +39,9 @@ RUN npm ci --force
 
 COPY . .
 ENV APP_BUILD_HASH=${BUILD_HASH}
+ENV NODE_OPTIONS="--max-old-space-size=8192"
+# Clear npm cache before build to save memory
+RUN npm cache clean --force
 RUN npm run build
 
 ######## WebUI backend ########
